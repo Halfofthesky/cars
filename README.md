@@ -6,6 +6,8 @@ A Claude skill for researchers and writers in the humanities and social sciences
 
 Built on Swales's Create a Research Space model, from *Genre Analysis* and *Academic Writing for Graduate Students*, with the problem formula from Booth and colleagues' *The Craft of Research*.
 
+<img width="750" alt="CARS" src="assets/cars.jpg" />
+
 [Download `cars.zip`](https://github.com/Halfofthesky/cars/releases/latest/download/cars.zip) · [View `SKILL.md`](cars/SKILL.md)
 
 ---
